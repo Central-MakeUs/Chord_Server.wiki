@@ -6,5 +6,5 @@
 
 <br><br><br>
 ## 02. 개발자 메뉴얼
-> **🪵 Git 브랜치 룰** <br>
+> [**🌿 Git Branch 전략** ](https://github.com/Central-MakeUs/Chord_Server.wiki.git)<br>
 > **💬 커밋 메시지 컨벤션**
