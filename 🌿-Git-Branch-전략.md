@@ -35,3 +35,13 @@ git checkout dev
 git pull
 git checkout -b feature/#12
 ```
+
+<br><br><br>
+
+# 4. 브랜치 삭제 예시
+```bash
+git checkout dev
+git pull origin dev
+git branch -d feature/#14
+git push origin --delete feature/#14
+```
